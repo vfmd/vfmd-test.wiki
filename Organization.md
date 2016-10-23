@@ -22,7 +22,7 @@ This is how the folder hierarchy looks like:
   * **Text processing**
       * UTF-8: Tests for handling of multibyte UTF-8 sequences
       * UTF-8 BOM: Tests for handling of the leading byte-order-mark in UTF-8
-  * Mixing HTML with vfmd
+  * **Mixing HTML with vfmd**
       * Verbatim container elements: Tests for including `pre`, `style` and `script` elements in vfmd.
 
 
